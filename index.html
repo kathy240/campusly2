@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campusly – Overview</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="auth.js"></script></head>
+<body>
+<aside>
+  <div class="logo"><i>▯</i><span>campusly<b>.</b></span></div>
+  <div class="tag">YOUR CAMPUS, CONNECTED</div>
+  <nav id="nav">
+    <a href="index.html" class="on">▦ Overview</a>
+    <a href="schedule.html">▤ My Schedule</a>
+    <a href="rooms.html">◎ Find a Room</a>
+    <a href="map.html">▱ Campus Map</a>
+  </nav>
+  <div class="help"><div class="ico" style="background:#fff;margin:0">?</div><h4>A little help?</h4><p>Find your way around campus with confidence.</p><a href="#">Visit help center →</a></div>
+  <div class="user"><div class="av" id="av">JD</div><div><b id="uname">Jamie Dela Cruz</b><br><small>BSIT · 3rd year</small></div><button class="btn" id="logout" style="margin-left:auto;padding:8px 14px;font-size:15px">Log out</button></div>
+</aside>
+<main>
+<section class="view on" id="overview">
+  <div class="stats">
+    <div class="card stat"><div class="t">Classes today<div class="ico">▯</div></div><strong>02</strong><span>A little learning, a lot of possibility</span></div>
+    <div class="card stat"><div class="t">Courses this semester<div class="ico">▤</div></div><strong>07</strong><span>One step closer to your goals</span></div>
+    <div class="card stat"><div class="t">Rooms to explore<div class="ico" style="background:#e3f6ec">◎</div></div><strong>04</strong><span>Find your next learning space</span></div>
+  </div>
+  <div class="two">
+    <div class="card">
+      <div class="hd"><div><h2>My weekly schedule</h2><p>September 7 – 11, 2026</p></div><button class="btn" id="add">+ &nbsp;Add class</button></div>
+      <div class="calwrap" id="cal1"></div>
+      <div class="legend" id="legend"></div>
+    </div>
+    <div>
+      <div class="card next">
+        <div class="top"><span>UP NEXT</span><span class="pill">Today · 09:00</span></div>
+        <h2>Human–Computer Interaction</h2><div class="code">IT 211 – BSIT 2A</div>
+        <p>◷ 09:00 · 1 hr 30 min</p><p>◎ CL 2 · IT Building</p>
+        <a class="go" href="map.html">Find this room →</a>
+      </div>
+      <div class="card today" style="margin-top:28px">
+        <div class="hd" style="margin:0"><h2 style="font-size:22px">Today’s classes</h2><span style="color:var(--mute)">2 classes</span></div>
+        <ul>
+          <li><div>09:00 · CL 2<strong>Human–Computer Interaction</strong>IT 211</div></li>
+          <li><div>13:00 · CL 1<strong>PATH FIT 3</strong>PATHFIT</div></li>
+        </ul>
+        <a href="schedule.html" class="link">View full schedule →</a>
+      </div>
+      <div class="card" style="margin-top:28px;background:var(--soft)"><b>New to campus?</b><p style="color:var(--mute);margin-top:6px">Find buildings and learning spaces on the <a href="map.html" style="color:var(--brand)">campus map.</a></p></div>
+    </div>
+  </div>
+</section>
+<div class="foot"><span>Less searching. More learning.</span><span>Campusly · Student prototype · Local demo data</span></div>
+</main>
+<script src="app.js"></script>
+</body></html>
